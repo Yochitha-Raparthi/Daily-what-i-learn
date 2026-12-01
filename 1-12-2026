@@ -1,0 +1,14 @@
+Today i learn about
+1. Advance java --> Inversion of control (Ioc) 
+                    Dependency Injection -> 3 types  --> 1. constructor Injection
+                                                         2. Setter
+                                                         3. Field
+
+               --> Response Entity --> return http response body --> status code + header + body
+               --> @Exception Handler
+               --> @ControllerAdvice
+               --> @RestControllerAdvice --> @ControllerAdvice + @ResponseBody
+
+2. SQL --> Indexing
+           Query Optimization
+               
