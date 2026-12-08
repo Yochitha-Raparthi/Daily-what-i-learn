@@ -1,0 +1,4 @@
+CopyOnWriteArrayList
+fail-fast, fail-safe
+ConcurrentModificationException  -> 3 ways to solve this Iterator.remove, list.removeIf, use CopyOnWriteArrayList
+UnsupportedOperationException in list.of, set.of --> java 9, Arrays.asList, list.copyOf -> java 10, UnmodifiableView
